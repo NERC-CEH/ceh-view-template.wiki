@@ -1,1 +1,1 @@
-<https://github.com/NERC-CEH/ceh-view-template/wiki/1.-Add-dates-to-%22Done%22-and-%22Outsanding%22>
+[Exercise 1](https://github.com/NERC-CEH/ceh-view-template/wiki/1.-Add-dates-to-%22Done%22-and-%22Outsanding%22>)
