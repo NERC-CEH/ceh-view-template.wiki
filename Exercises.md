@@ -1,1 +1,0 @@
-Here are some exercises which will get you up and running with CEH View
